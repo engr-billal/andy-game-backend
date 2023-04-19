@@ -11,4 +11,4 @@ router.post('/signup', register)
 // @desc    Login a user
 router.post('/login', login)
 
-module.exports = router
+module.exports = router;
